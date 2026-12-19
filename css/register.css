@@ -1,0 +1,17 @@
+/* Registration options */
+#main-title {
+    text-align: center;
+    color: rgb(21, 145, 155);
+}
+
+fieldset {
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+@media screen and (max-width: 600px) {
+    fieldset {
+        width: 100%;
+    }
+}

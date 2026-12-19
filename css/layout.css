@@ -1,0 +1,138 @@
+/* Grid Layout */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 20px;
+}
+
+/* Shared Panels and Cards */
+.panel {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(220, 220, 220);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgb(210, 220, 220);
+    padding: 18px;
+    margin-bottom: 20px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 600px) {
+    .feature-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .panel {
+        padding: 12px;
+    }
+}
+
+/* Home and dashboard navigation */
+body {
+    padding-top: 0;
+    margin: 0;
+}
+
+.fixed-heading {
+    position: sticky;
+    padding: 10px;
+}
+
+.fixed-heading .navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px 14px;
+    margin: 6px auto 0;
+    font-size: 15px;
+}
+
+.navigation a {
+    margin: 0;
+}
+
+.navigation form {
+    width: auto;
+    margin: 0;
+}
+
+.brand {
+    font-size: 28px;
+}
+
+.container {
+    margin: 28px auto;
+    overflow-wrap: anywhere;
+}
+
+footer, .home > center {
+    text-align: center;
+    border-top: 1px solid rgb(180, 220, 220);
+    padding: 18px;
+}
+
+.feature-grid .panel {
+    margin: 0;
+}
+
+.card h2, .panel h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.stats div, .message, .urgent {
+    background-color: white;
+    border-left: 4px solid rgb(8, 127, 140);
+    padding: 12px;
+}
+
+.urgent {
+    border-left-color: rgb(210, 85, 35);
+    margin: 20px auto;
+    width: 100%;
+    max-width: none;
+}
+
+form {
+    width: 100%;
+}
+
+button {
+    background-color: rgb(8, 127, 140);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 15px;
+    margin: 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: rgb(5, 95, 105);
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+@media screen and (max-width: 800px) {
+    .fixed-heading {
+        position: static;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,89 @@
+/* Images */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: rgb(8, 127, 140);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border: 1px solid rgb(8, 127, 140);
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: rgb(5, 95, 105);
+    color: rgb(255, 255, 255);
+}
+
+@media screen and (max-width: 600px) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+}
+
+/* Home page */
+.hero, #prevention, #symptoms {
+    scroll-margin-top: 170px;
+}
+
+.hero h1, .hero h2, .hero p {
+    margin: 8px auto;
+}
+
+.hero h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.services fieldset {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.services p {
+    margin: 4px 5px;
+}
+
+.prevention {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.prevention img {
+    width: 46%;
+}
+
+.prevention li {
+    line-height: 1.8;
+}
+
+@media screen and (max-width: 800px) {
+    .hero, #prevention, #symptoms {
+        scroll-margin-top: 12px;
+    }
+
+    .prevention {
+        display: block;
+    }
+
+    .prevention img {
+        width: 100%;
+    }
+}
