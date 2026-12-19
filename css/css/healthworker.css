@@ -1,0 +1,251 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    color: black;
+    margin: 20px;
+    font-size: 14px;
+}
+
+h2 {
+    color: blue;
+    text-align: center;
+    font-size: 26px;
+}
+
+.navigation {
+    position: relative;
+    z-index: 1;
+    margin: 20px auto;
+}
+
+/* Navigation Links */
+p a {
+    color: blue;
+    text-decoration: none;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+p a:hover {
+    color: darkblue;
+    text-decoration: underline;
+}
+
+/* Form */
+form {
+    max-width: 850px;
+    width: 100%;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Fieldset */
+fieldset {
+    background-color: white;
+    border: 1px solid lightblue;
+    border-left: 5px solid blue;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    position: relative;
+    overflow: visible;
+    min-width: 0;
+}
+
+legend {
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 5px;
+    table-layout: fixed;
+}
+
+td {
+    padding: 5px;
+    vertical-align: middle;
+    overflow-wrap: break-word;
+}
+
+.gender-options {
+    white-space: nowrap;
+    overflow-wrap: normal;
+}
+
+.gender-options input[type="radio"] {
+    width: auto;
+    margin: 0 3px 0 0;
+    vertical-align: middle;
+}
+
+.gender-options label {
+    display: inline;
+    white-space: nowrap;
+    margin-right: 3px;
+}
+
+label {
+    font-weight: bold;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: white;
+    color: black;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Input Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: blue;
+    box-shadow: 0 0 0 3px rgba(0, 0, 255, 0.15);
+}
+
+/* Radio Buttons and Checkboxes */
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: blue;
+    cursor: pointer;
+}
+
+/* Error Messages */
+form p {
+    color: red;
+    font-size: 12px;
+    margin: 3px 0;
+    font-weight: normal;
+}
+
+/* Success Message */
+#success {
+    color: green;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Buttons */
+button {
+    display: inline-block;
+    border: none;
+    padding: 11px 28px;
+    margin: 5px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    background-color: blue;
+    color: white;
+}
+
+/* Submit Hover */
+button[type="submit"]:hover {
+    background-color: darkblue;
+    box-shadow: 0 4px 9px rgba(0, 0, 139, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Reset Button */
+button[type="reset"] {
+    background-color: lightgray;
+    color: black;
+}
+
+/* Reset Hover */
+button[type="reset"]:hover {
+    background-color: darkgray;
+    color: black;
+    box-shadow: 0 4px 9px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+/* ID Selector */
+#fullname {
+    background-color: white;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 700px) {
+    body {
+        margin: 10px;
+    }
+
+    form {
+        width: 100%;
+        gap: 10px;
+    }
+
+    fieldset {
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    table {
+        border-spacing: 3px;
+    }
+
+    td {
+        padding: 3px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="password"],
+    input[type="number"],
+    select,
+    textarea {
+        padding: 7px;
+        font-size: 12px;
+    }
+
+    .navigation {
+        margin: 15px auto;
+    }
+
+    button {
+        padding: 9px 18px;
+    }
+}

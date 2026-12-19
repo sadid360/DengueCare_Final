@@ -1,0 +1,257 @@
+/* Home and dashboard navigation */
+body {
+    padding-top: 0;
+    margin: 0;
+}
+
+.fixed-heading {
+    position: sticky;
+    padding: 10px;
+}
+
+.fixed-heading .navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px 14px;
+    margin: 6px auto 0;
+    font-size: 15px;
+}
+
+.navigation a {
+    margin: 0;
+}
+
+.navigation form {
+    width: auto;
+    margin: 0;
+}
+
+.brand {
+    font-size: 28px;
+}
+
+.container {
+    margin: 28px auto;
+    overflow-wrap: anywhere;
+}
+
+footer, .home > center {
+    text-align: center;
+    border-top: 1px solid rgb(180, 220, 220);
+    padding: 18px;
+}
+
+/* Home page */
+.hero, #prevention, #symptoms {
+    scroll-margin-top: 170px;
+}
+
+.hero h1, .hero h2, .hero p {
+    margin: 8px auto;
+}
+
+.hero h2 {
+    font-size: 20px;
+}
+
+.services fieldset {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.services p {
+    margin: 4px 5px;
+}
+
+.prevention {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.prevention img {
+    width: 46%;
+}
+
+.prevention li {
+    line-height: 1.8;
+}
+
+/* Dashboard cards and messages */
+.feature-grid .panel {
+    margin: 0;
+}
+
+.card h2, .panel h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.card p {
+    font-weight: normal;
+    color: rgb(51, 51, 51);
+    margin: 0;
+}
+
+.card:hover {
+    border-color: rgb(8, 127, 140);
+    text-decoration: none;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.stats div, .message, .urgent {
+    background-color: white;
+    border-left: 4px solid rgb(8, 127, 140);
+    padding: 12px;
+}
+
+.stats div {
+    flex: 1 1 120px;
+}
+
+.stats strong {
+    display: block;
+    color: rgb(8, 127, 140);
+    font-size: 24px;
+}
+
+.urgent {
+    border-left-color: rgb(210, 85, 35);
+    margin: 20px auto;
+    width: 100%;
+    max-width: none;
+}
+
+.badge, .eyebrow, summary {
+    color: rgb(5, 95, 105);
+    font-weight: bold;
+}
+
+summary {
+    cursor: pointer;
+}
+
+/* Forms and searches */
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+form {
+    width: 100%;
+}
+
+label {
+    margin: 12px 0 6px;
+}
+
+input:not([type]), input[type="search"] {
+    display: block;
+    width: 95%;
+    padding: 8px;
+    border: 1px solid rgb(180, 190, 195);
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+label input, label select {
+    margin-top: 5px;
+}
+
+button {
+    background-color: rgb(8, 127, 140);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 15px;
+    margin: 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: rgb(5, 95, 105);
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+button.danger {
+    background-color: rgb(176, 51, 56);
+}
+
+button.danger:hover {
+    background-color: rgb(140, 35, 40);
+}
+
+.filters {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    max-width: none;
+}
+
+.filters label {
+    flex: 1;
+    min-width: 0;
+}
+
+.scroll {
+    overflow-x: auto;
+    background-color: white;
+}
+
+.scroll table {
+    min-width: 720px;
+    table-layout: auto;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid rgb(180, 220, 220);
+    text-align: left;
+}
+
+th {
+    color: white;
+    background-color: rgb(8, 127, 140);
+}
+
+@media screen and (max-width: 800px) {
+    .fixed-heading {
+        position: static;
+    }
+
+    .hero, #prevention, #symptoms {
+        scroll-margin-top: 12px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .filters, .prevention {
+        display: block;
+    }
+
+    .prevention img, .urgent {
+        width: 100%;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
